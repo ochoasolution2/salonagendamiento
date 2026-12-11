@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+.wwebjs_auth
+uploads/logo.*
+*.log
+.DS_Store

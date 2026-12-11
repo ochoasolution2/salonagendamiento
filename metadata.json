@@ -1,0 +1,7 @@
+{
+  "name": "SalonOS v1.4 multisalón",
+  "description": "Sistema multisalón tipo AgendaPro para estilistas y manicuristas en Colombia: agenda, reserva online, POS, comisiones y WhatsApp QR + Meta. v1.4.1: whatsapp-web.js 1.34.8, soporte LID, fechas, D1 (0 al menú), A1 (404 en DELETE).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
